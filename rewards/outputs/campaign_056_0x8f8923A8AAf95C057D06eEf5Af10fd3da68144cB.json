@@ -1,0 +1,924 @@
+{
+  "contractAddress": "0x8f8923A8AAf95C057D06eEf5Af10fd3da68144cB",
+  "timestamp": "2025-10-28T23:46:29.732Z",
+  "totalAddresses": 106,
+  "data": [
+    {
+      "address": "0xDcf4C52339733727f321eB3EbA672A6Fe4dCAF1c",
+      "tokens": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x450484d45938fEc8067a0bACBc2582A870bB1D15",
+      "tokens": [
+        6,
+        7,
+        8
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0xD47653Ca19BFd777BF20c6c236d9924c853095fB",
+      "tokens": [
+        10
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xA60A0894AdBA0b8Fd9aA19a3885B1E496403a256",
+      "tokens": [
+        11
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x0a8a4883910a557537bAFb0043d383F38FDf66d6",
+      "tokens": [
+        12,
+        13
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xB5123e4464AC9400AA55ded0e20ea4cC40C45680",
+      "tokens": [
+        14
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x2399154DE140A19fb6020E8CD135C431a5717a43",
+      "tokens": [
+        15
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xe3372d0dd4d07e96EA86Cc21F0820dd9A129d8eF",
+      "tokens": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x33ceC9DAF180f0DA7Ec0b2D448c89B54bB727B0d",
+      "tokens": [
+        22
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xc2F7503d26620B72F8b44Cc62A87205E822FEa60",
+      "tokens": [
+        26
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x8710F31ab80f006ab801B819Cac074F3EAeD19E9",
+      "tokens": [
+        27,
+        28
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x98462Fe3cf4706EacfE60374b269AE131F5157d5",
+      "tokens": [
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0x4143122B805966fc162E063D0905D344eC7fCb2d",
+      "tokens": [
+        34
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xf442451f77d92ee05F02245a52aFDF3a7E2af39D",
+      "tokens": [
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xd2b8D0B95c38E503d264bD239977eF43CD2D0Af5",
+      "tokens": [
+        53,
+        54
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xB9899Af01eFD3458A8aA3AAcE3f0e72F9F5a16DB",
+      "tokens": [
+        55,
+        56,
+        57
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0x31c4dE21A541ba54c701c20ED1cC8B8Aa2528fac",
+      "tokens": [
+        58,
+        59
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xD24c23be9580108Bef74873b8394ff465D99A81C",
+      "tokens": [
+        60,
+        61
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x498a5Cf6bb1888aFC0dea80B288E22f96f486611",
+      "tokens": [
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xE3fB00c0E8C9bcf2Ceac6BA1B3695aE527a43A79",
+      "tokens": [
+        77
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xbF2DA53568A4A8cF12318864374bdDAb7A5aD290",
+      "tokens": [
+        82
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xd99694fD205Cc2c9d5EBFFc5fD5ca5cb5416Ed03",
+      "tokens": [
+        87,
+        88
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xDB3C6F60aE2560001840511d3261c6278ab17369",
+      "tokens": [
+        89,
+        90,
+        91
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0xEfd5a35b30AF1a7D0f8cD2488f6C9F5095809dAC",
+      "tokens": [
+        92
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x6abB4C4bEd3ac7F2278f93e3d2225EE5ab1817A2",
+      "tokens": [
+        98,
+        99,
+        100,
+        101
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0xF6577b70004EE14710741AF068595417E8061A58",
+      "tokens": [
+        102,
+        103
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x47696AFE378E980E47cb6A8940c6EC3EB9905419",
+      "tokens": [
+        106
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x519E72Aa19b6fE7f2f2937B27d5cc1FCD5Eb7508",
+      "tokens": [
+        119
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x617924bC4C88554782522A232D3A3059aF0e5B73",
+      "tokens": [
+        120
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xC022f77a0df5C71c0061084f426bC09Bc208F13D",
+      "tokens": [
+        137
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xebDadC721F936616Ee9921B2098CB7c5B8b5950a",
+      "tokens": [
+        138,
+        139
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x8510233d73557eFC00211BC1C94031A1AA116A47",
+      "tokens": [
+        140
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x301ad608b3f8bC4eaFc92f3db7b61274Ef2D0138",
+      "tokens": [
+        141
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x6CA0b7Fd4F1F28C1847474D8C237A49E9702FEA6",
+      "tokens": [
+        142
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x73220F669b4c66b2ef6270cf2f462D3869cC928a",
+      "tokens": [
+        143,
+        144
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x3Ea1403ADf666b9c8c8Fe1707B720108316EFdb1",
+      "tokens": [
+        145
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x1E2Ba4f232a57FDDaa2e6FF058BfC5ebc1449ab8",
+      "tokens": [
+        146,
+        147
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x02cdEc2fA3c796322199a86e34bE8A81d4e97f79",
+      "tokens": [
+        148,
+        149,
+        150,
+        151
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x18334DF1aA8ebe0582C360828924cC60C5C53Ca3",
+      "tokens": [
+        152,
+        153
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xA34061C0f044E950F24c5889246D95151B6d015e",
+      "tokens": [
+        154
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xE6a05f8e24E4C578aa537D038b895Ea68e360098",
+      "tokens": [
+        155,
+        156
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xC041ab1c8677bEaCc64e3FC06E6e1B9D5E38932C",
+      "tokens": [
+        157,
+        158
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xaE9b4064C10AEFEC998399c7bC7880AF42c769FA",
+      "tokens": [
+        159,
+        160
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x51aF58AdEdC06B43FC270E28b7002fAb9D3d9144",
+      "tokens": [
+        161
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x4fC4cC89115b0BBd3907BBd39a56b11eD9271513",
+      "tokens": [
+        369,
+        370
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x0899Dc3D61dabFca19068Cdac4408443Be895fF8",
+      "tokens": [
+        374,
+        375,
+        376,
+        377,
+        378
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xEeC7F9D189209349a0CF503d26127BC6F27554D5",
+      "tokens": [
+        380,
+        381
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x41089B971D22ed2be9E0Dabb7Da3b5A702B737f5",
+      "tokens": [
+        382,
+        383,
+        384,
+        385,
+        386
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0x9ed1e1e7dadCa1C28911f435c54862BA0AE7EA67",
+      "tokens": [
+        387,
+        388,
+        389
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0xcDbfA0Cb3293394911AfA20eE9d0aB6dF9Ede03A",
+      "tokens": [
+        390,
+        391,
+        392,
+        393
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0xa43b64B7298C18ff58623F145B8E7321d785e9cD",
+      "tokens": [
+        394,
+        395
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x52B2d5aaeBD2b41eB4a43B84C24bfB7B04a2CD68",
+      "tokens": [
+        396,
+        397,
+        398
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0x258a879092d153001103E108ae926cB18FbB9B8c",
+      "tokens": [
+        401
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xf07f75BB8F797EE29cA6bbD5A1E87f2c5C2B34d3",
+      "tokens": [
+        403,
+        404,
+        405,
+        406,
+        407
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xF95bf9A4C8C065E1Ec8F428650BEB1aF2c6f4DeD",
+      "tokens": [
+        408,
+        409,
+        410
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0xEA0305BE91f3Ccd4beb15434D6a701cf9367c553",
+      "tokens": [
+        411,
+        412,
+        413,
+        414,
+        415
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xcDd0db4DdEfc5eaea6A22104d0a3d945DCCf8fEf",
+      "tokens": [
+        416
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xb645C36664eEb0434119E4BdA005500e67A76aaa",
+      "tokens": [
+        417,
+        418,
+        419
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0x8dC1474C7a04da1C32733b56E26B5Fad9f5DEcDA",
+      "tokens": [
+        420,
+        421
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x656D15D724eADAC2355cbd4982056F8DdA617ce2",
+      "tokens": [
+        422,
+        423,
+        424,
+        425,
+        426
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xa05358a2e627228cd724eDEE46d7Fe3Ea6EE2512",
+      "tokens": [
+        427,
+        428,
+        429
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0xcBBAF3d59AC36814b0f287D7f0eBB37193C78E99",
+      "tokens": [
+        430,
+        431
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xABc738638D5Ebce46999d2c6D0C4b336D0933185",
+      "tokens": [
+        432,
+        433,
+        434
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0x5a853D310266FC50e80468B1758ec49a82f72673",
+      "tokens": [
+        435,
+        436,
+        437,
+        438
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x04cA982417717E52000b9a07CBFb1adFAdE3e113",
+      "tokens": [
+        439,
+        440,
+        441,
+        442
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x8FeDc71Fc96CDdDE253319689d07e5B0452DEAeF",
+      "tokens": [
+        443,
+        444,
+        445
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0xf0D4f139b5EC436D80F96502437Aed249A2Be196",
+      "tokens": [
+        446,
+        447,
+        448,
+        449,
+        450
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xa5a63EbfBFb4848C98F0Cde2E943Cc35feED7bc1",
+      "tokens": [
+        451
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xCa0319Cc2D738a24cA9f9783177EdEd464eAeeFb",
+      "tokens": [
+        452,
+        453,
+        454,
+        455
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x72206e55fc059A1554050dA228dD26e85718C20c",
+      "tokens": [
+        456,
+        457,
+        458
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0x44E149572e91BF35DcAB6fe49168637c21418ea2",
+      "tokens": [
+        459,
+        460,
+        461,
+        462,
+        463
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0x014EBa469C8406e194f88cf1971375c3A321827A",
+      "tokens": [
+        464,
+        465,
+        466,
+        467
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x688d3Cb4057A591288A77E203dA3d356F6A4985C",
+      "tokens": [
+        169,
+        170,
+        171,
+        172,
+        173
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xeB7F3833d81558B3faCd0C40B5B2Fc0a18770542",
+      "tokens": [
+        185,
+        186,
+        187,
+        188
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x3cbf7ce2C943c6e4208D36934eB658ed3CCb8446",
+      "tokens": [
+        189,
+        190,
+        191,
+        192,
+        193
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0x321d6D2cA7F505dAefA80d468Acac5e5EeAe09D4",
+      "tokens": [
+        194,
+        195,
+        196,
+        197
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x1456Fd3C915e62Bf7e350f4753507E133C62A103",
+      "tokens": [
+        198,
+        199,
+        200
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0x4B7AbE648E92c7913DE0330240236Aa6027418Ef",
+      "tokens": [
+        242
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x3523A7C74Bbb924E315D96ED2818beD2939A47e2",
+      "tokens": [
+        246
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x81874C33630b23072D0c43c89b56ebC61A711bA0",
+      "tokens": [
+        251
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x2e82124E9631eDC3F63F8614a5c4Cdb3EAd38444",
+      "tokens": [
+        256
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x83fA6383AE7e011F17085f359AE4bf2bfe4F725A",
+      "tokens": [
+        258,
+        259,
+        260
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0xb79f249268B7936f93a9136DA1f16EA258f090C2",
+      "tokens": [
+        261
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0xA1AC9882c1f2fa810EEBad1ADeE4B71eE2454A19",
+      "tokens": [
+        262,
+        263,
+        264
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0x24B28C6c6B064269b27FA9271BE90A1091eeEdE5",
+      "tokens": [
+        273,
+        274
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x9857C04532995D8946585C4Ced832f5b0355Cb51",
+      "tokens": [
+        275
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x68fc9f860e2DE330113A91cED97eE03cf8174c8a",
+      "tokens": [
+        283,
+        284,
+        285,
+        286,
+        287
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xC363eeeA81591989C61D5020021f31b35EE5703f",
+      "tokens": [
+        288,
+        289,
+        290
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0xF15E97b2f52c5AA042910D2591C47C6C02AcaBe2",
+      "tokens": [
+        291,
+        292
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xD6Ff26E4298024c3ce5E1cE49e80b3F6167D56e4",
+      "tokens": [
+        293,
+        294,
+        295,
+        296,
+        297
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xb62eb7374d92820D8AE15faF199949F9F51C39eE",
+      "tokens": [
+        298,
+        299,
+        300,
+        301
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x93B6BFa91344c1818Ac47d7CA87A0635F00F5E71",
+      "tokens": [
+        302,
+        303,
+        304,
+        305
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x6d9FC3850f7AEDd209235baFF4D64542F8bbcFAb",
+      "tokens": [
+        311,
+        312,
+        313,
+        314
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0xFb4e3b795d10F678811C72707Dd381d398E2d075",
+      "tokens": [
+        315,
+        316
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xd0B22147765E6E39C8Fb7fb1D6A8469A2CA460ec",
+      "tokens": [
+        331,
+        332,
+        333,
+        334,
+        335
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0x61ab759daB89b3fba41A758B0A7de9E4470F1ca4",
+      "tokens": [
+        336,
+        337,
+        338,
+        339
+      ],
+      "balance": 4
+    },
+    {
+      "address": "0x0d0663F28B326492b3d8eb1904f8ade82438817F",
+      "tokens": [
+        340,
+        341,
+        342
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0xcA00b2090Ad51AFef87E9c9C8f98cBa8f7A215F0",
+      "tokens": [
+        343,
+        344,
+        345,
+        346,
+        347
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0x129876735C1a29a7af6201359B1f24f4865b3139",
+      "tokens": [
+        348,
+        349,
+        350
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0x4ca9E73E1B23F1814C6f427599dE2Fa2c3718010",
+      "tokens": [
+        351,
+        352,
+        353
+      ],
+      "balance": 3
+    },
+    {
+      "address": "0xAf1C2e052D8b7C1D5fE6324194a5bA6d83d9BFDd",
+      "tokens": [
+        354,
+        355
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0xB6655365311833f13705F9026eD1Ff8bCACC9121",
+      "tokens": [
+        356,
+        357
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x4406FD8C7Bc06bDCCFB933438Bbf3eF632c3C02d",
+      "tokens": [
+        358,
+        359
+      ],
+      "balance": 2
+    },
+    {
+      "address": "0x2F8a7ce6F0939F80Baa3129e285Bf9923E4E0b77",
+      "tokens": [
+        469,
+        470,
+        471,
+        472,
+        473
+      ],
+      "balance": 5
+    },
+    {
+      "address": "0xEec66737E685278E6a2C495a6Fe4679A14c68F35",
+      "tokens": [
+        479
+      ],
+      "balance": 1
+    },
+    {
+      "address": "0x50bdBB66D28C9FC25E0BA209b7bBE84099720Ecc",
+      "tokens": [
+        481,
+        482
+      ],
+      "balance": 2
+    }
+  ]
+}
